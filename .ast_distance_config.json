@@ -6,7 +6,7 @@
     "lang": "rust"
   },
   "target": {
-    "path": "src/commonMain/kotlin/io/github/kotlinmania/reqwest",
+    "path": "src/common/commonMain/kotlin/io/github/kotlinmania/reqwest",
     "lang": "kotlin"
   },
   "checks": {
