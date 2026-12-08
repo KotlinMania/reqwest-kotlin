@@ -1,0 +1,5 @@
+package = io.github.kotlinmania.reqwest.wasm.cinterop
+headers = wasm_wrapper.h
+headerFilter = wasm_wrapper.h
+compilerOpts = -Isrc/native/interop/cinterop
+staticLibraries = wasm_wrapper.a

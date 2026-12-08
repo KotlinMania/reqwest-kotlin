@@ -16,15 +16,15 @@ For every Rust crate this repo owns (under `tmp/`), this file lists every **cros
 
 | package | module | inbound use sites | distinct caller crates | distinct caller repos | codex sites |
 |---|---|---:|---:|---:|---:|
-| `reqwest` | `reqwest` | 111 | 21 | 7 | 89 |
+| `reqwest` | `reqwest` | 133 | 23 | 9 | 89 |
 
 ## `reqwest`
 
-### Inbound symbols (29 distinct, 111 total `use` sites)
+### Inbound symbols (30 distinct, 133 total `use` sites)
 
 Sorted by codex demand, then total demand. The first symbols are the priority queue for porting `reqwest`.
 
-#### `reqwest::StatusCode` — 19 site(s) (15 codex, 4 other, 13 caller crates)
+#### `reqwest::StatusCode` — 23 site(s) (15 codex, 8 other, 15 caller crates)
 
 - ✅ `codex-kotlin/codex-api` `src/files.rs:7` — `use reqwest::StatusCode`
 - ✅ `codex-kotlin/codex-app-server` `tests/suite/v2/connection_handling_websocket.rs:25` — `use reqwest::StatusCode`
@@ -38,9 +38,9 @@ Sorted by codex demand, then total demand. The first symbols are the priority qu
 - ✅ `codex-kotlin/codex-login` `src/device_code_auth.rs:1` — `use reqwest::StatusCode`
 - ✅ `codex-kotlin/codex-protocol` `src/error.rs:19` — `use reqwest::StatusCode`
 - ✅ `codex-kotlin/codex-protocol` `src/error_tests.rs:12` — `use reqwest::StatusCode`
-- _… and 7 more site(s)._
+- _… and 11 more site(s)._
 
-#### `reqwest::header::HeaderMap` — 14 site(s) (14 codex, 0 other, 8 caller crates)
+#### `reqwest::header::HeaderMap` — 19 site(s) (14 codex, 5 other, 9 caller crates)
 
 - ✅ `codex-kotlin/codex-backend-client` `src/client.rs:20` — `use reqwest::header::HeaderMap`
 - ✅ `codex-kotlin/codex-client` `src/request.rs:3` — `use reqwest::header::HeaderMap`
@@ -54,9 +54,9 @@ Sorted by codex demand, then total demand. The first symbols are the priority qu
 - ✅ `codex-kotlin/codex-responses-api-proxy` `src/lib.rs:20` — `use reqwest::header::HeaderMap`
 - ✅ `codex-kotlin/codex-rmcp-client` `src/auth_status.rs:11` — `use reqwest::header::HeaderMap`
 - ✅ `codex-kotlin/codex-rmcp-client` `src/http_client_adapter.rs:27` — `use reqwest::header::HeaderMap`
-- _… and 2 more site(s)._
+- _… and 7 more site(s)._
 
-#### `reqwest::header::HeaderValue` — 11 site(s) (11 codex, 0 other, 9 caller crates)
+#### `reqwest::header::HeaderValue` — 14 site(s) (11 codex, 3 other, 10 caller crates)
 
 - ✅ `codex-kotlin/codex-api` `src/files.rs:280` — `use reqwest::header::HeaderValue`
 - ✅ `codex-kotlin/codex-backend-client` `src/client.rs:22` — `use reqwest::header::HeaderValue`
@@ -69,6 +69,8 @@ Sorted by codex demand, then total demand. The first symbols are the priority qu
 - ✅ `codex-kotlin/codex-responses-api-proxy` `src/dump.rs:215` — `use reqwest::header::HeaderValue`
 - ✅ `codex-kotlin/codex-responses-api-proxy` `src/lib.rs:22` — `use reqwest::header::HeaderValue`
 - ✅ `codex-kotlin/codex-rmcp-client` `src/utils.rs:7` — `use reqwest::header::HeaderValue`
+- `hf-hub-kotlin/hf-hub` `src/client.rs:6` — `use reqwest::header::HeaderValue`
+- _… and 2 more site(s)._
 
 #### `reqwest::header::HeaderName` — 6 site(s) (6 codex, 0 other, 5 caller crates)
 
@@ -79,7 +81,7 @@ Sorted by codex demand, then total demand. The first symbols are the priority qu
 - ✅ `codex-kotlin/codex-rmcp-client` `src/http_client_adapter.rs:28` — `use reqwest::header::HeaderName`
 - ✅ `codex-kotlin/codex-rmcp-client` `src/utils.rs:6` — `use reqwest::header::HeaderName`
 
-#### `reqwest::Response` — 7 site(s) (5 codex, 2 other, 6 caller crates)
+#### `reqwest::Response` — 8 site(s) (5 codex, 3 other, 7 caller crates)
 
 - ✅ `codex-kotlin/codex-client` `src/default_client.rs:9` — `use reqwest::Response`
 - ✅ `codex-kotlin/codex-core-plugins` `src/remote_bundle.rs:11` — `use reqwest::Response`
@@ -88,31 +90,36 @@ Sorted by codex demand, then total demand. The first symbols are the priority qu
 - ✅ `codex-kotlin/codex-protocol` `src/error_tests.rs:10` — `use reqwest::Response`
 - `eventsource-stream-kotlin/eventsource-stream` `examples/request.rs:4` — `use reqwest::Response`
 - `eventsource-stream-kotlin/eventsource-stream` `tests/eventsource-stream.rs:4` — `use reqwest::Response`
+- `hf-hub-kotlin/hf-hub` `src/retry.rs:3` — `use reqwest::Response`
 
-#### `reqwest::Url` — 6 site(s) (5 codex, 1 other, 5 caller crates)
+#### `reqwest::Url` — 8 site(s) (5 codex, 3 other, 7 caller crates)
 
 - ✅ `codex-kotlin/codex-exec-server` `src/client/reqwest_http_client.rs:16` — `use reqwest::Url`
 - ✅ `codex-kotlin/codex-protocol` `src/error_tests.rs:13` — `use reqwest::Url`
 - ✅ `codex-kotlin/codex-responses-api-proxy` `src/lib.rs:16` — `use reqwest::Url`
 - ✅ `codex-kotlin/codex-rmcp-client` `src/auth_status.rs:9` — `use reqwest::Url`
 - ✅ `codex-kotlin/codex-rmcp-client` `src/perform_oauth_login.rs:11` — `use reqwest::Url`
+- `hf-hub-kotlin/hf-hub` `src/repository/listing.rs:13` — `use reqwest::Url`
+- `prometheus-kotlin/prometheus` `src/push.rs:11` — `use reqwest::Url`
 - `rmcp-kotlin/rmcp` `src/transport/auth.rs:10` — `use reqwest::Url`
 
-#### `reqwest::header::AUTHORIZATION` — 6 site(s) (5 codex, 1 other, 3 caller crates)
+#### `reqwest::header::AUTHORIZATION` — 7 site(s) (5 codex, 2 other, 4 caller crates)
 
 - ✅ `codex-kotlin/codex-responses-api-proxy` `src/dump.rs:212` — `use reqwest::header::AUTHORIZATION`
 - ✅ `codex-kotlin/codex-responses-api-proxy` `src/lib.rs:18` — `use reqwest::header::AUTHORIZATION`
 - ✅ `codex-kotlin/codex-rmcp-client` `src/auth_status.rs:10` — `use reqwest::header::AUTHORIZATION`
 - ✅ `codex-kotlin/codex-rmcp-client` `src/http_client_adapter.rs:25` — `use reqwest::header::AUTHORIZATION`
 - ✅ `codex-kotlin/codex-rmcp-client` `src/rmcp_client.rs:21` — `use reqwest::header::AUTHORIZATION`
+- `hf-hub-kotlin/hf-hub` `src/client.rs:6` — `use reqwest::header::AUTHORIZATION`
 - `rmcp-kotlin/rmcp` `src/transport/auth.rs:10` — `use reqwest::header::AUTHORIZATION`
 
-#### `reqwest::header::CONTENT_TYPE` — 4 site(s) (4 codex, 0 other, 4 caller crates)
+#### `reqwest::header::CONTENT_TYPE` — 5 site(s) (4 codex, 1 other, 5 caller crates)
 
 - ✅ `codex-kotlin/codex-backend-client` `src/client.rs:19` — `use reqwest::header::CONTENT_TYPE`
 - ✅ `codex-kotlin/codex-cloud-tasks` `src/env_detect.rs:2` — `use reqwest::header::CONTENT_TYPE`
 - ✅ `codex-kotlin/codex-responses-api-proxy` `src/dump.rs:213` — `use reqwest::header::CONTENT_TYPE`
 - ✅ `codex-kotlin/codex-rmcp-client` `src/http_client_adapter.rs:26` — `use reqwest::header::CONTENT_TYPE`
+- `prometheus-kotlin/prometheus` `src/push.rs:10` — `use reqwest::header::CONTENT_TYPE`
 
 #### `reqwest::Client` — 8 site(s) (3 codex, 5 other, 7 caller crates)
 
@@ -125,21 +132,23 @@ Sorted by codex demand, then total demand. The first symbols are the priority qu
 - `wiremock-kotlin/wiremock` `tests/timeout.rs:1` — `use reqwest::Client`
 - `wiremock-kotlin/wiremock` `tests/tokio.rs:1` — `use reqwest::Client`
 
-#### `reqwest::header::USER_AGENT` — 3 site(s) (3 codex, 0 other, 3 caller crates)
+#### `reqwest::header::USER_AGENT` — 4 site(s) (3 codex, 1 other, 4 caller crates)
 
 - ✅ `codex-kotlin/codex-backend-client` `src/client.rs:23` — `use reqwest::header::USER_AGENT`
 - ✅ `codex-kotlin/codex-cloud-tasks` `src/util.rs:62` — `use reqwest::header::USER_AGENT`
 - ✅ `codex-kotlin/codex-login` `src/auth/default_client.rs:15` — `use reqwest::header::USER_AGENT`
+- `hf-hub-kotlin/hf-hub` `src/client.rs:6` — `use reqwest::header::USER_AGENT`
+
+#### `reqwest::Method` — 3 site(s) (2 codex, 1 other, 3 caller crates)
+
+- ✅ `codex-kotlin/codex-client` `src/default_client.rs:8` — `use reqwest::Method`
+- ✅ `codex-kotlin/codex-exec-server` `src/client/reqwest_http_client.rs:15` — `use reqwest::Method`
+- `prometheus-kotlin/prometheus` `src/push.rs:11` — `use reqwest::Method`
 
 #### `reqwest::ClientBuilder` — 2 site(s) (2 codex, 0 other, 1 caller crates)
 
 - ✅ `codex-kotlin/codex-rmcp-client` `src/perform_oauth_login.rs:10` — `use reqwest::ClientBuilder`
 - ✅ `codex-kotlin/codex-rmcp-client` `src/utils.rs:4` — `use reqwest::ClientBuilder`
-
-#### `reqwest::Method` — 2 site(s) (2 codex, 0 other, 2 caller crates)
-
-- ✅ `codex-kotlin/codex-client` `src/default_client.rs:8` — `use reqwest::Method`
-- ✅ `codex-kotlin/codex-exec-server` `src/client/reqwest_http_client.rs:15` — `use reqwest::Method`
 
 #### `reqwest::RequestBuilder` — 2 site(s) (2 codex, 0 other, 1 caller crates)
 
@@ -157,10 +166,20 @@ Sorted by codex demand, then total demand. The first symbols are the priority qu
 - `eventsource-stream-kotlin/eventsource-stream` `examples/request.rs:5` — `use reqwest::ResponseBuilderExt`
 - `eventsource-stream-kotlin/eventsource-stream` `tests/eventsource-stream.rs:5` — `use reqwest::ResponseBuilderExt`
 
+#### `reqwest::Error` — 2 site(s) (1 codex, 1 other, 2 caller crates)
+
+- ✅ `codex-kotlin/codex-otel` `src/events/session_telemetry.rs:46` — `use reqwest::Error`
+- `hf-hub-kotlin/hf-hub` `src/retry.rs:3` — `use reqwest::Error as ReqwestError`
+
 #### `reqwest::IntoUrl` — 2 site(s) (1 codex, 1 other, 2 caller crates)
 
 - ✅ `codex-kotlin/codex-client` `src/default_client.rs:7` — `use reqwest::IntoUrl`
 - `rmcp-kotlin/rmcp` `src/transport/auth.rs:10` — `use reqwest::IntoUrl`
+
+#### `reqwest::blocking::Client` — 2 site(s) (1 codex, 1 other, 2 caller crates)
+
+- ✅ `codex-kotlin/codex-responses-api-proxy` `src/lib.rs:17` — `use reqwest::blocking::Client`
+- `prometheus-kotlin/prometheus` `src/push.rs:8` — `use reqwest::blocking::Client`
 
 #### `reqwest::header::ACCEPT` — 2 site(s) (1 codex, 1 other, 2 caller crates)
 
@@ -171,17 +190,9 @@ Sorted by codex demand, then total demand. The first symbols are the priority qu
 
 - ✅ `codex-kotlin/codex-otel` `src/otlp.rs:9` — `use reqwest::Certificate as ReqwestCertificate`
 
-#### `reqwest::Error` — 1 site(s) (1 codex, 0 other, 1 caller crates)
-
-- ✅ `codex-kotlin/codex-otel` `src/events/session_telemetry.rs:46` — `use reqwest::Error`
-
 #### `reqwest::Identity` — 1 site(s) (1 codex, 0 other, 1 caller crates)
 
 - ✅ `codex-kotlin/codex-otel` `src/otlp.rs:10` — `use reqwest::Identity as ReqwestIdentity`
-
-#### `reqwest::blocking::Client` — 1 site(s) (1 codex, 0 other, 1 caller crates)
-
-- ✅ `codex-kotlin/codex-responses-api-proxy` `src/lib.rs:17` — `use reqwest::blocking::Client`
 
 #### `reqwest::cookie::Jar` — 1 site(s) (1 codex, 0 other, 1 caller crates)
 
@@ -210,6 +221,10 @@ Sorted by codex demand, then total demand. The first symbols are the priority qu
 #### `reqwest::header` — 1 site(s) (0 codex, 1 other, 1 caller crates)
 
 - `sentry-kotlin/sentry` `src/transports/reqwest.rs:2` — `use reqwest::header as ReqwestHeaders`
+
+#### `reqwest::header::IF_NONE_MATCH` — 1 site(s) (0 codex, 1 other, 1 caller crates)
+
+- `hf-hub-kotlin/hf-hub` `src/repository/download.rs:26` — `use reqwest::header::IF_NONE_MATCH`
 
 #### `reqwest::header::WWW_AUTHENTICATE` — 1 site(s) (0 codex, 1 other, 1 caller crates)
 
